@@ -1,0 +1,58 @@
+import { Destination } from "@/components/explore/DestinationCard";
+
+export const destinations: Destination[] = [
+  {
+    id: 1,
+    title: "Bali Beach",
+    country: "Indonesia",
+    image: "/images/bali.jpg",
+    rating: 4.9,
+    price: 950,
+    season: "Summer",
+  },
+  {
+    id: 2,
+    title: "Swiss Alps",
+    country: "Switzerland",
+    image: "/images/switzerland.jpg",
+    rating: 4.8,
+    price: 1800,
+    season: "Winter",
+  },
+  {
+    id: 3,
+    title: "Paris",
+    country: "France",
+    image: "/images/paris.jpg",
+    rating: 4.7,
+    price: 1400,
+    season: "Spring",
+  },
+  {
+    id: 4,
+    title: "Maldives",
+    country: "Maldives",
+    image: "/images/maldives.jpg",
+    rating: 5,
+    price: 2300,
+    season: "All Year",
+  },
+  {
+    id: 5,
+    title: "Tokyo",
+    country: "Japan",
+    image: "/images/tokyo.jpg",
+    rating: 4.9,
+    price: 1700,
+    season: "Autumn",
+  },
+  {
+    id: 6,
+    title: "Cox's Bazar",
+    country: "Bangladesh",
+    image: "/images/coxbazar.jpg",
+    rating: 4.8,
+    price: 300,
+    season: "Winter",
+  },
+];
